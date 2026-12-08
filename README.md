@@ -6,7 +6,7 @@ When an AI assistant tells a developer to `pip install` a package that isn't on 
 name and fill it with malware. The next developer who trusts the AI installs it. This attack is called
 **slopsquatting**. This project measures how often seven current and older language models suggest such names.
 
-![Research poster](poster.png)
+![Research poster](Poster 48 × 36 in@2x.png)
 
 Research poster for the Purdue Undergraduate Research Conference (ENGL 304), Sreekar Sreeram, Purdue University.
 
